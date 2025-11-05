@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contrat d’Adoption - LarkEnCielle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form method="post" action="#">
+<div class="page">
+    <div class="first-part">
+        <button type="button" class="remove_animal" title="Retirer cet animal">-</button>
+
+        <header>
+            <figure>
+                <img src="logo.png" alt="Larkencielle" width="100" height="100" />
+            </figure>
+            <p>
+                <strong class="name">Association LarkEnCielle</strong><br>
+                <strong>1 Avenue Henri IV</strong><br>
+                <strong>92190 MEUDON</strong><br>
+                larkencielle@hotmail.com<br>
+                RNA : W922012122
+            </p>
+        </header>
+
+        <h1 onclick="document.querySelector('.id').focus();">
+            CONTRAT D’ADOPTION - ATTESTATION DE CESSION N°<span role="textbox" class="short id" contenteditable="true"></span>
+        </h1>
+
+        <section class="form-section">
+            <p>
+                JE SOUSSIGNÉE, Florine Godinho, Présidente de l'association « LarkEnCielle » certifie avoir cédé :
+            </p>
+
+            <h2>À</h2>
+
+            <div class="form-row">
+                <label data-for="nom">Nom et prénom :</label>
+                <input class="nom" name="name" type="text">
+            </div>
+
+            <div class="form-row">
+                <label data-for="adresse">Adresse :</label>
+                <input class="adresse" name="address" type="text">
+            </div>
+
+            <div class="form-row">
+                <label data-for="cp">Code postal :</label>
+                <input type="text" name="postcode" class="short cp">
+                <label data-for="ville" class="inline">Ville :</label>
+                <input class="ville" name="city" type="text">
+            </div>
+
+            <div class="form-row">
+                <label data-for="tel">Téléphone :</label>
+                <input class="tel" name="phone" type="text">
+                <label data-for="mail" class="inline">E-mail :</label>
+                <input class="mail" name="email" type="email" autocomplete="email">
+            </div>
+
+            <div class="form-row">
+                <label data-for="profession">Profession :</label>
+                <input class="profession" name="job" type="text">
+            </div>
+
+            <div class="form-row adh">
+                <span>Adhérent :</span>
+                <input type="radio" class="adherent-oui" name="adherent" value="1">
+                <label data-for="adherent-oui">Oui</label>
+                <input type="radio" class="adherent-non" name="adherent" value="2">
+                <label data-for="adherent-non">Non</label>
+            </div>
+
+            <fieldset>
+                <div class="form-row">
+                    <label data-for="idnum">Pièce d’identité n° :</label>
+                    <input class="idnum" name="idnumber" type="text">
+                </div>
+
+                <div class="form-row">
+                    <label data-for="delivree">Délivrée le :</label>
+                    <input class="delivree" name="iddeliverydate" type="date">
+                    <label data-for="prefecture" class="inline">Préfecture :</label>
+                    <input class="prefecture" name="idcity" type="text">
+                </div>
+            </fieldset>
+        </section>
+
+        <section class="form-section">
+            <h2>L’animal</h2>
+
+            <div class="form-row">
+                <label data-for="nomanimal">Nom :</label>
+                <input type="text" name="animal_name" class="short nomanimal">
+                <label data-for="datenaissance" class="inline">Date de naissance :</label>
+                <input class="datenaissance" name="animal_birthdate" type="date">
+                <label data-for="sexe" class="inline">Sexe :</label>
+                <input type="text" name="animal_sex" class="short sexe">
+            </div>
+
+            <div class="form-row">
+                <label data-for="phenotype">Phénotype :</label>
+                <input class="phenotype" name="phenotype" type="text">
+            </div>
+
+            <div class="form-row infos">
+                <label data-for="infos">Informations complémentaires :</label>
+                <textarea class="infos" name="info" rows="3"></textarea>
+            </div>
+
+            <fieldset>
+                <div class="form-row">
+                    <label data-for="tarif">Tarif d’adoption :</label>
+                    <input type="number" name="price" step="0.01" class="short tarif"> €
+                    <label data-for="paiement" class="inline">Mode de règlement :</label>
+                    <input type="text" name="paymentmethod" class="medium paiement">
+                </div>
+            </fieldset>
+        </section>
+
+        <section class="signatures">
+            <div class="form-row">
+                <label data-for="lieu">À :</label>
+                <input type="text" name="signature_city" class="medium lieu">
+                <hr>
+                <label data-for="date-signature" class="inline">Le :</label>
+                <input class="date-signature" name="signature_date" type="date">
+            </div>
+            <p class="small italic">Fait en 2 exemplaires</p>
+
+            <div class="signature-box">
+                <p>
+                    <strong>Signature précédée de la mention « lu et approuvé »</strong>
+                </p>
+                <div class="signatures-placeholder">
+                    <div>
+                        <p>
+                            L’adoptant
+                        </p>
+                        <div class="sign-line"></div>
+                    </div>
+                    <div>
+                        <p>
+                            L’association « LarkEnCielle »
+                        </p>
+                        <div class="sign-line"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="page-break"><span>Coupure de page</span></div>
+
+    <p class="add_animal_container"><button type="button" id="add_animal" title="Ajouter un animal">+</button></p>
+
+    <section class="conditions">
+        <h2>LE CONTRAT D’ADOPTION – CONDITIONS GÉNÉRALES</h2>
+        <p>
+            Par ce contrat, les deux parties acceptent les conditions d'adoption suivantes :
+        </p>
+        <ol>
+            <li>
+                En adoptant chez nous, vous vous engagez à vous renseigner sur les besoins de votre futur animal, et à lui fournir tout ce dont il a
+                besoin. Etre adoptant signifie que l’animal adopté dépendra de vous. C’est donc un engagement très sérieux : nos animaux ne sont
+                pas des peluches. Ils mangent, ils boivent, ils ont besoin d’une cage propre et adaptée, et leur arrive de tomber malade. De plus,
+                chaque animal a son caractère, ses besoins et ses émotions propres. Lorsque vous déclarez être apte à subvenir à tous ses besoins,
+                vous déclarez également avoir les moyens financiers de l’emmener chez le vétérinaire. Cet animal sera le plus souvent extrait d’une
+                vie difficile en amont, vous serez alors sa chance d’acquérir la stabilité dont il a besoin, autant physiquement que psychologiquement.
+                Notez aussi qu’être propriétaire d’un animal est contraignant : départ de vacances à prévoir autrement, déménagements plus
+                complexes, etc.
+            </li>
+            <li>
+                L’adoptant s’engage à garder cet animal tout au long de sa vie. L’association interdit le replacement de l’animal, qu’il soit donné
+                ou vendu. Si par malheur l’adoptant devait s’en séparer, il devra impérativement contacter l’association (Larkencielle) qui récupèrera
+                l’animal. L’association ne peut être tenue responsable si elle est dans l’incapacité d’accueillir l’animal. Auquel cas, l’association
+                replacera l’animal depuis le domicile de l’adoptant.
+            </li>
+            <li>
+                L’association interdit aux adoptants de laisser leurs animaux dormir à l’extérieur. Ils doivent impérativement avoir une place dans
+                leur propriété, à l’abri et à l’intérieur (la température minimale requise pour un rat est de 17 degrés Celsius, courant d’air à proscrire).
+                L’association interdit également la divagation de l’animal (errance sans surveillance).
+            </li>
+            <li>
+                S’il arrive quelque chose à l’animal, les adoptants s’engagent à tenir informé l’association le plus rapidement possible. Ils
+                s’engagent également à tout mettre en œuvre pour son bien être (soins vétérinaires si urgence, contact des vétérinaires, les
+                fourrières, l’ICAD ainsi que les alentours si fugue).
+            </li>
+            <li>
+                L’adoptant s’engage à ne pas euthanasier l’animal sauf s’il présente un état de santé irrécupérable et que celui-ci est diagnostiqué
+                par un vétérinaire. Si tel est le cas, l’adoptant en informera « Larkencielle » avant toutes choses.
+            </li>
+            <li>
+                Les adoptants s’engagent à fournir régulièrement des nouvelles de l’animal à l’association : toutes les deux semaines les deux
+                premiers mois, puis tous les deux mois pendant 6 mois, puis occasionnellement.
+            </li>
+            <li>
+                L’association se décharge de toute responsabilité en cas de maladie ultérieure à l’adoption. A savoir, les animaux qui arrivent chez
+                nous ont pour la plupart un passé difficile. L’association ne peut donc garantir un état de santé optimal de l’animal. L’association
+                s’engage à communiquer les éléments connus de l’historique de santé de l’animal.
+            </li>
+            <li>
+                L’adoptant s’engage à régler les frais liés à l’animal (Vétérinaire – Nourriture – Litière – Frais d’adoption etc.). Ils ne seront pas
+                remboursés en cas de restitution de l’animal.
+            </li>
+            <li>
+                L’association interdit formellement la reproduction. Si d’aventure l’animal adopté chez nous n’est pas stérilisé, quelle que soit la
+                raison, l’adoptant s’engage à ne pas le faire se reproduire.
+            </li>
+            <li>
+                Le présent contrat doit être signé en deux exemplaires à l'association, avec une copie de pièce d'identité ainsi que le règlement
+                et une photo de la cage de l’adoptant.
+            </li>
+            <li>
+                En cas de non-respect de l'un des articles du présent contrat ainsi que des textes de lois en vigueur, l'association s'autorise à
+                reprendre l'animal.
+            </li>
+            <li>
+                L'association « Larkencielle » rappelle que l'adoption d'un animal doit être impérativement et uniquement la conséquence d'un
+                acte réfléchi.
+            </li>
+        </ol>
+
+        <div class="signatures">
+            <div class="form-row">
+                <label data-for="lieu2">À :</label>
+                <input type="text" name="signature_city2" class="medium lieu2">
+                <hr>
+                <label data-for="date-signature2" class="inline">Le :</label>
+                <input class="date-signature2" name="signature_date2" type="date">
+            </div>
+
+            <div class="signature-box">
+                <p>
+                    <strong>Signature précédée de la mention « lu et approuvé »</strong>
+                </p>
+                <div class="signatures-placeholder">
+                    <div>
+                        <p>
+                            L’adoptant
+                        </p>
+                        <div class="sign-line"></div>
+                    </div>
+                    <div>
+                        <p>
+                            L’association « LarkEnCielle »
+                        </p>
+                        <div class="sign-line"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>
+            Association « LarkEnCielle » — Association de protection animale à but non lucratif de fait<br>
+            114 rue Salvador Allende, 92000 Nanterre — larkencielle@hotmail.com — RNA : W922012122
+        </p>
+    </footer>
+
+    <script type="text/javascript" src="script.js"></script>
+</div>
+</form>
+</body>
+</html>
